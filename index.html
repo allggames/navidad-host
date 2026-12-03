@@ -175,7 +175,7 @@ main{position:relative;z-index:0}
 .gift.today .gift-number{background:#3d0b0cd9;color:#fff4b8}
 .gift.claimed .gift-number{background:#413019}
 @media(max-width:360px){.gift{width:10.8%;font-size:12px;padding-top:2px}.gift-number{padding:0 2px}.gift small{font-size:7px;padding:0 2px}}
-</style><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow:wght@700;800&display=swap" rel="stylesheet"><meta name="theme-color" content="#090909"></head><body><div id="host-loading" role="status" aria-label="Cargando Navidad HOST">
+.gift-reveal[hidden]{display:none}.gift-reveal{width:112px;height:80px;margin:0 auto 5px;pointer-events:none}.gift-reveal svg{display:block;width:100%;height:100%;overflow:visible}.gift-reveal .reveal-lid{transform-origin:70px 45px;animation:nav-open-lid .65s cubic-bezier(.2,.8,.3,1) both}.gift-reveal .reveal-sparks{transform-origin:70px 40px;animation:nav-open-sparks .85s ease-out both}.gift-reveal .reveal-box{transform-origin:70px 90px;animation:nav-open-box .5s ease-out both}#modal.gift-just-opened #prize{animation:nav-open-title .45s .12s both}@keyframes nav-open-lid{0%{transform:translateY(0) rotate(0)}35%{transform:translateY(-3px) rotate(-6deg)}100%{transform:translate(-5px,-15px) rotate(-12deg)}}@keyframes nav-open-sparks{0%{opacity:0;transform:scale(.25)}40%{opacity:1}100%{opacity:.8;transform:scale(1)}}@keyframes nav-open-box{0%,100%{transform:scale(1)}40%{transform:scale(.95,1.04)}}@keyframes nav-open-title{from{opacity:.55;transform:translateY(4px)}to{opacity:1;transform:none}}</style><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow:wght@700;800&display=swap" rel="stylesheet"><meta name="theme-color" content="#090909"></head><body><div id="host-loading" role="status" aria-label="Cargando Navidad HOST">
 
   <img
     src="https://allggames.github.io/host-menu/assets/logo-host.png"
@@ -319,7 +319,7 @@ main{position:relative;z-index:0}
 <path d="M150 3 L156.4 16.5 171 18.3 160.3 28.7 163.1 43.3 150 36.3 136.9 43.3 139.7 28.7 129 18.3 143.6 16.5Z" fill="url(#gold)" stroke="#fff0b1" stroke-width=".9"/>
 <path d="M150 4 L150 24 130 18.5 150 24 137 42.5 150 24 163 42.5 150 24 170 18.5 150 24Z" fill="#fff5bb" opacity=".28"/>
 </g>
-</svg><div id="gifts"></div></div><footer><p>Del 1 al 25 de diciembre · Un regalo por día · Canje válido solo en el día</p><a href="https://allggames.github.io/host-menu/">Ver menú HOST</a></footer></main><dialog id="modal"><button class="close" aria-label="Cerrar" id="close">×</button><p id="day"></p><h2 id="prize"></h2><p id="message"></p><form class="claim-form" id="claimForm" hidden><label>Nombre y apellido<input id="clientName" autocomplete="name" maxlength="100" minlength="2" required></label><label>WhatsApp (10 dígitos, sin 0 ni 15)<input id="clientPhone" type="tel" autocomplete="tel" maxlength="20" required placeholder="3761234567"></label><label><input type="checkbox" required> Acepto que HOST registre mis datos para gestionar la promoción y el canje.</label><button type="submit" id="claimSubmit">ABRIR MI REGALO</button></form><p class="coupon" id="coupon"></p><a class="redeem" id="redeem" hidden href="https://wa.me/5493764167507">Consultar por WhatsApp</a></dialog><script>
+</svg><div id="gifts"></div></div><footer><p>Del 1 al 25 de diciembre · Un regalo por día · Canje válido solo en el día</p><a href="https://allggames.github.io/host-menu/">Ver menú HOST</a></footer></main><dialog id="modal"><button class="close" aria-label="Cerrar" id="close">×</button><p id="day"></p><div id="giftReveal" class="gift-reveal" hidden aria-hidden="true"><svg viewBox="0 0 140 100"><g class="reveal-sparks" fill="#ffcf55"><path d="M20 13l3 7 7 3-7 3-3 7-3-7-7-3 7-3z M118 15l3 6 6 3-6 3-3 6-3-6-6-3 6-3z M70 1l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><circle cx="36" cy="8" r="2"/><circle cx="103" cy="7" r="2"/><circle cx="9" cy="43" r="2"/><circle cx="131" cy="43" r="2"/></g><g class="reveal-box"><rect x="41" y="48" width="58" height="43" rx="5" fill="#c62519" stroke="#f76a35" stroke-width="2"/><path d="M64 48h12v43H64z" fill="#ffce58"/><path d="M43 70h54v5H43z" fill="#e9a332"/></g><g class="reveal-lid"><path d="M69 39C42 35 46 14 58 24Q67 31 70 39Q73 28 84 24C99 17 99 35 70 39Z" fill="#ffc44d" stroke="#ffe69e" stroke-width="2"/><rect x="36" y="39" width="68" height="15" rx="4" fill="#ed462b" stroke="#ff9350" stroke-width="2"/><path d="M63 39h14v15H63z" fill="#ffcf58"/></g></svg></div><h2 id="prize"></h2><p id="message"></p><form class="claim-form" id="claimForm" hidden><label>Nombre y apellido<input id="clientName" autocomplete="name" maxlength="100" minlength="2" required></label><label>WhatsApp (10 dígitos, sin 0 ni 15)<input id="clientPhone" type="tel" autocomplete="tel" maxlength="20" required placeholder="3761234567"></label><label><input type="checkbox" required> Acepto que HOST registre mis datos para gestionar la promoción y el canje.</label><button type="submit" id="claimSubmit">ABRIR MI REGALO</button></form><p class="coupon" id="coupon"></p><a class="redeem" id="redeem" hidden href="https://wa.me/5493764167507">Consultar por WhatsApp</a></dialog><script>
 const demo=new URLSearchParams(location.search).get('demo')==='1';
 // El servidor valida la activación y la fecha.
 let liveEnabled=false,statusLoaded=false,todayPublished=false;
@@ -337,11 +337,16 @@ function read(){try{return JSON.parse(localStorage.getItem(key)||'{}')||{}}catch
 function pick(){let r=Math.random()*100;for(const [name,w] of prizes){r-=w;if(r<0)return name}return prizes[0][0]}
 const rows=[{days:[1,2,3,4,5,6,7],y:87,w:76},{days:[8,9,10,11,12,13],y:71,w:63},{days:[14,15,16,17,18],y:55,w:50},{days:[19,20,21,22],y:39,w:37},{days:[23,24],y:26,w:15},{days:[25],y:14,w:0}].map(row=>({...row,n:row.days.length}));
 const gifts=document.getElementById('gifts'),modal=document.getElementById('modal');
+let liveOpenedDay=0, giftOpenSequence=0;
+function resetGiftAnimation(){document.getElementById('giftReveal').hidden=true;modal.classList.remove('gift-just-opened');}
+function playGiftAnimation(){resetGiftAnimation();if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.getElementById('giftReveal').hidden=false;modal.classList.add('gift-just-opened');}
+async function recoverGift(day){let token;try{token=localStorage.getItem('host_nav_device');}catch{return null;}if(!token)return null;const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),2500);try{const res=await fetch(dbUrl+'/rest/v1/rpc/host_christmas_recover',{method:'POST',headers:{apikey:dbKey,'Content-Type':'application/json'},body:JSON.stringify({p_day:day,p_token:token}),signal:controller.signal,cache:'no-store'});if(!res.ok)return null;const data=await res.json();return data?.found===true&&data.day===day&&data.claim_code?data:null;}catch{return null;}finally{clearTimeout(timer);}}
+
 function render(){
   const active=activeDay();updateStatus();gifts.replaceChildren();
   for(const row of rows){for(let i=0;i<row.n;i++){
     const day=row.days[i],b=document.createElement('button');
-    const isToday=day===active, past=active>0&&day<active, opened=demo&&!!claimed[day];
+    const isToday=day===active, past=active>0&&day<active, opened=demo?!!claimed[day]:liveOpenedDay===day;
     b.type='button';b.className='gift'+(day===25?' final':'')+(day%2===0||day===25?' gold':'')+(past?' past':'')+(opened?' claimed':'')+(isToday?' today':'');
     b.style.left=(50-row.w/2+(row.n===1?0:row.w*i/(row.n-1)))+'%';b.style.top=row.y+'%';
     b.disabled=!isToday;
@@ -352,14 +357,16 @@ function render(){
 }
 async function openGift(day){
   if(day!==activeDay())return;
+  const sequence=++giftOpenSequence;resetGiftAnimation();
   document.getElementById('day').textContent='Día '+day+' de diciembre';
   document.getElementById('claimForm').hidden=true;document.getElementById('redeem').hidden=true;document.getElementById('coupon').textContent='';
   if(!demo){
     document.getElementById('prize').textContent='Regalo del día';
     document.getElementById('message').textContent='Consultando disponibilidad...';
     if(!modal.open)modal.showModal();
-    await loadStatus();
-    if(!modal.open||day!==activeDay())return;
+    const [existing]=await Promise.all([recoverGift(day),loadStatus()]);
+    if(!modal.open||day!==activeDay()||sequence!==giftOpenSequence)return;
+    if(existing){showCoupon(existing,day,false);return;}
     if(!statusLoaded||!liveEnabled||!todayPublished){document.getElementById('prize').textContent='Regalo del día';document.getElementById('message').textContent=!statusLoaded?'Estamos consultando la disponibilidad. Volvé a intentarlo.':!liveEnabled?'Hoy la promoción no está activa. Estate atento a nuestras historias.':'El premio todavía no está disponible.';return;}
     document.getElementById('prize').textContent='¡Abrí tu regalo!';
     document.getElementById('message').textContent='Completá tus datos para participar. Un regalo por teléfono y día. Solo podés canjearlo hoy, antes de las 00:00.';
@@ -370,29 +377,35 @@ async function openGift(day){
   const old=!!claimed[day];if(!old){claimed[day]=pick();try{localStorage.setItem(key,JSON.stringify(claimed))}catch{}}
   document.getElementById('prize').textContent=claimed[day];
   document.getElementById('message').textContent=old?'Ya abriste este regalo. Premio de prueba.':'¡Sorpresa! Premio de prueba, no válido para canje.';
-  modal.showModal();render();
+  modal.showModal();if(!old)playGiftAnimation();render();
 }
 let claimBusy=false;
 async function loadStatus(){
  if(demo)return;
  try{const day=today();const opts={headers:{apikey:dbKey},cache:'no-store'};const [res,gift]=await Promise.all([fetch(dbUrl+'/rest/v1/host_christmas_settings?select=enabled&id=eq.1',opts),fetch(dbUrl+'/rest/v1/host_christmas_days?select=day&day=eq.'+day+'&published=eq.true',opts)]);if(!res.ok||!gift.ok)throw Error();const data=await res.json();const days=await gift.json();liveEnabled=data[0]?.enabled===true;todayPublished=days.length>0;statusLoaded=true;}catch{liveEnabled=false;todayPublished=false;statusLoaded=false;}updateStatus();updateCountdown();
 }
+function showCoupon(data,day,animate){
+  document.getElementById('claimForm').hidden=true;
+  document.getElementById('prize').textContent=data.prize;
+  document.getElementById('message').textContent=(data.terms?data.terms+' · ':'')+(data.redeemed_at?'Ya canjeado.':'Válido únicamente hoy hasta las 23:59 (hora argentina).');
+  document.getElementById('coupon').textContent='Código: '+data.claim_code;
+  const link=document.getElementById('redeem');link.href='https://wa.me/5493764167507?text='+encodeURIComponent('¡Hola HOST! Quiero canjear mi regalo de Navidad del día '+day+': '+data.prize+' — Código: '+data.claim_code);link.textContent='CANJEAR POR WHATSAPP';link.hidden=!!data.redeemed_at;
+  liveOpenedDay=day;
+  if(animate&&!data.redeemed_at)playGiftAnimation();
+  render();
+}
 document.getElementById('claimForm').onsubmit=async e=>{
  e.preventDefault();if(demo||claimBusy||!activeDay())return;
  claimBusy=true;const submit=document.getElementById('claimSubmit');submit.disabled=true;
- const day=activeDay(),name=document.getElementById('clientName').value.trim(),phone=document.getElementById('clientPhone').value.trim();
+ const sequence=giftOpenSequence,day=activeDay(),name=document.getElementById('clientName').value.trim(),phone=document.getElementById('clientPhone').value.trim();
  document.getElementById('message').textContent='Consultando tu regalo...';
  try{
   let token=localStorage.getItem('host_nav_device');if(!token){token=crypto.randomUUID();localStorage.setItem('host_nav_device',token);}
   const res=await fetch(dbUrl+'/rest/v1/rpc/host_christmas_claim',{method:'POST',headers:{apikey:dbKey,'Content-Type':'application/json'},body:JSON.stringify({p_day:day,p_name:name,p_phone:phone,p_token:token})});
   const data=await res.json();if(!res.ok||!data.ok)throw Error(data.message||'No se pudo abrir el regalo.');
   try{localStorage.setItem('host_nav_profile',JSON.stringify({name,phone}));}catch{}
-  if(!modal.open||day!==activeDay())return;
-  document.getElementById('claimForm').hidden=true;
-  document.getElementById('prize').textContent=data.prize;
-  document.getElementById('message').textContent=(data.terms?data.terms+' · ':'')+(data.redeemed_at?'Ya canjeado.':'Válido únicamente hoy hasta las 23:59 (hora argentina).');
-  document.getElementById('coupon').textContent='Código: '+data.claim_code;
-  const link=document.getElementById('redeem');link.href='https://wa.me/5493764167507?text='+encodeURIComponent('¡Hola HOST! Quiero canjear mi regalo de Navidad del día '+day+': '+data.prize+' — Código: '+data.claim_code);link.textContent='CANJEAR POR WHATSAPP';link.hidden=!!data.redeemed_at;
+  if(!modal.open||day!==activeDay()||sequence!==giftOpenSequence)return;
+  showCoupon(data,day,true);
  }catch(err){document.getElementById('message').textContent=err.message||'Volvé a intentarlo.';}finally{claimBusy=false;submit.disabled=false;}
 };
 const initialStatus=loadStatus();setInterval(loadStatus,30000);
@@ -400,6 +413,7 @@ document.getElementById('demoControls').hidden=!demo;
 document.getElementById('prevDay').onclick=()=>{if(demo&&demoDay>1){demoDay--;render()}};
 document.getElementById('nextDay').onclick=()=>{if(demo&&demoDay<25){demoDay++;render()}};
 let lastDay=activeDay();setInterval(()=>{if(!demo&&activeDay()!==lastDay){lastDay=activeDay();if(modal.open)modal.close();todayPublished=false;statusLoaded=false;render();loadStatus()}},1000);
+modal.addEventListener('close',()=>{giftOpenSequence++;resetGiftAnimation();});
 document.getElementById('close').onclick=()=>modal.close();modal.onclick=e=>{if(e.target===modal)modal.close()};
 
 const lights=document.getElementById('lights');for(const [y,n,w] of [[78,3,45],[129,4,85],[190,5,125],[255,7,180],[324,8,220]])for(let i=0;i<n;i++){const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('cx',150-w/2+i*w/(n-1));c.setAttribute('cy',y);c.setAttribute('r',2.4);c.setAttribute('fill',i%2?'#ffdc5c':'#ff9460');c.setAttribute('class','light');c.style.animationDelay=(i*.23)+'s';lights.append(c)}render();
