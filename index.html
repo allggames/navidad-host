@@ -355,12 +355,17 @@ async function openGift(day){
   document.getElementById('day').textContent='Día '+day+' de diciembre';
   document.getElementById('claimForm').hidden=true;document.getElementById('redeem').hidden=true;document.getElementById('coupon').textContent='';
   if(!demo){
-    if(!statusLoaded||!liveEnabled||!todayPublished){document.getElementById('prize').textContent='Regalo del día';document.getElementById('message').textContent=!statusLoaded?'Estamos consultando la disponibilidad. Volvé a intentarlo.':!liveEnabled?'Hoy la promoción no está activa. Estate atento a nuestras historias.':'El premio todavía no está disponible.';modal.showModal();return;}
+    document.getElementById('prize').textContent='Regalo del día';
+    document.getElementById('message').textContent='Consultando disponibilidad...';
+    if(!modal.open)modal.showModal();
+    await loadStatus();
+    if(!modal.open||day!==activeDay())return;
+    if(!statusLoaded||!liveEnabled||!todayPublished){document.getElementById('prize').textContent='Regalo del día';document.getElementById('message').textContent=!statusLoaded?'Estamos consultando la disponibilidad. Volvé a intentarlo.':!liveEnabled?'Hoy la promoción no está activa. Estate atento a nuestras historias.':'El premio todavía no está disponible.';return;}
     document.getElementById('prize').textContent='¡Abrí tu regalo!';
     document.getElementById('message').textContent='Completá tus datos para participar. Un regalo por teléfono y día. Solo podés canjearlo hoy, antes de las 00:00.';
     document.getElementById('claimForm').hidden=false;
     try{const profile=JSON.parse(localStorage.getItem('host_nav_profile')||'{}');document.getElementById('clientName').value=profile.name||'';document.getElementById('clientPhone').value=profile.phone||'';}catch{}
-    modal.showModal();return;
+    return;
   }
   const old=!!claimed[day];if(!old){claimed[day]=pick();try{localStorage.setItem(key,JSON.stringify(claimed))}catch{}}
   document.getElementById('prize').textContent=claimed[day];
